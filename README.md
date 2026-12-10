@@ -6,6 +6,8 @@ Sistema de gestión médica para el Instituto de Salud Integral de la Mujer (Rio
 
 **[Descargar la última versión](https://github.com/dyyys0ft/ISIM/releases/latest)**
 
+También está disponible en el sitio: [dyyys0ft.github.io/#isim](https://dyyys0ft.github.io/#isim).
+
 En la página de Releases descargue el paquete de su plataforma:
 
 | Plataforma | Archivo |
